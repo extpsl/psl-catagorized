@@ -9,6 +9,9 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
+// PSL Catagorized is a biased version of the PSL meant to be used alongside the official Public Suffix List (PSL).
+// The official PSL (Public Suffix List) may be obtained via https://publicsuffix.org/list/public_suffix_list.dat.
+
 // ONLY pull this list from https://catagorized.extended.publicsuffix.net/list/free-private-domain-registry.txt,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
@@ -580,6 +583,11 @@ is-a.dev
 // Yunamo : https://yunamo.com/
 // Submitted by James <support@yunamo.com>
 loc.cc
+
+// ZaNiC : http://www.za.net/
+// Submitted by registry <hostmaster@nic.za.net>
+za.net
+za.org
 
 // Zerexa domains : https://nic.fj.kg
 // Submitted by Zerexa Team <admin@zerexa.net>
