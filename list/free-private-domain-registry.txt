@@ -3,8 +3,7 @@
 // Catagory Definition: PSL included entries that was registered by a private party unaffiliated with the TLD-
 // operator under IANA delegated ccTLD, gTLD, or NewgTLD, that functions like a TLD. Some may call this a pTLD.-
 // DDNS domains that offers NS delegation, or a domain that operates similar to an IANA TLD may also fall under-
-// this catagory. You may use this as a blocklist for your service to prevent abuse.
-
+// this catagory. "Free" means it can be registered at no cost. You may use this as a blocklist for your service.
 
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this
