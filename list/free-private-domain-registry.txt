@@ -581,6 +581,10 @@ is-a.dev
 // Submitted by James <support@yunamo.com>
 loc.cc
 
+// Zerexa domains : https://nic.fj.kg
+// Submitted by Zerexa Team <admin@zerexa.net>
+fj.kg
+
 // Zone.ID: https://zone.id
 // Submitted by Gx1.org <security@gx1.org>
 zone.id
