@@ -1,4 +1,4 @@
-// PSL Catagorized
+// PSL categorized
 // List Catagory: Browser only
 // List Catagory Definition: PSL included entries that the submitter claim is for Web Browser use only. Entries in this list-
 // seeks only benefits such as separation for cookies, password manager records, browsing history, etc. Entries in this-
@@ -9,15 +9,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-// PSL Catagorized is a biased version of the PSL created by @pencilnav, and meant to be used alongside the official 
+// PSL categorized is a biased version of the PSL created by @pencilnav, and meant to be used alongside the official 
 // Public Suffix List (PSL). publicsuffix.net is registered by @pencilnav, and is not affiliated with the PSL project.
 // The official Public Suffix List may be obtained via https://publicsuffix.org/list/public_suffix_list.dat.
 
-// ONLY pull this list from https://catagorized.extended.publicsuffix.net/list/browser-only.txt,
+// ONLY pull this list from https://categorized.extended.publicsuffix.net/list/browser-only.txt,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// Instructions on pulling and using this list can be found at https://catagorized.extended.publicsuffix.net/docs/.
+// Instructions on pulling and using this list can be found at https://categorized.extended.publicsuffix.net/docs/.
 
-// ===BEGIN PSL-CATAGORIZED LIST===
+// ===BEGIN PSL-CATEGORIZED LIST===
 
-// ===BEGIN PSL-CATAGORIZED LIST===
+// ===BEGIN PSL-CATEGORIZED LIST===

@@ -1,5 +1,5 @@
-# psl-catagorized
-A catagorized, biased version of the PSL (Public Suffix List), used alongside the official Public Suffix List (PSL) for != or other creative need. 
+# psl-categorized
+A categorized, biased version of the PSL (Public Suffix List), used alongside the official Public Suffix List (PSL) for != or other creative need. 
 
 A extpsl (Extended Public Suffix List) project.
 
@@ -7,11 +7,11 @@ A extpsl (Extended Public Suffix List) project.
 
 ## Obtaining the list
 
-The following PSL Catagorized list can be obtained under it's list file name under https://catagorized.extended.publicsuffix.net/list/.
+The following PSL categorized list can be obtained under it's list file name under https://categorized.extended.publicsuffix.net/list/.
 
 ### Free Private Domain Registry
 ~~~
-https://catagorized.extended.publicsuffix.net/list/free-private-domain-registry.txt
+https://categorized.extended.publicsuffix.net/list/free-private-domain-registry.txt
 ~~~
 
 Catagory Definition: PSL included entries that was registered by a private party unaffiliated with the TLD-
@@ -21,7 +21,7 @@ this catagory. "Free" means it can be registered at no cost. You may use this as
 
 ### Private Domain Registry
 ~~~
-https://catagorized.extended.publicsuffix.net/list/private-domain-registry.txt
+https://categorized.extended.publicsuffix.net/list/private-domain-registry.txt
 ~~~
 Catagory Definition: PSL included entries that was registered by a private party unaffiliated with the TLD-
 operator under IANA delegated ccTLD, gTLD, or NewgTLD, that functions like a TLD. Some may call this a pTLD.-

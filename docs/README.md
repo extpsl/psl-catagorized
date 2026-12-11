@@ -1,5 +1,5 @@
-# Public Suffix List Catagorized Documentation
+# Public Suffix List Categorized Documentation
 
-A catagorized, biased version of the PSL (Public Suffix List). A extpsl (Extended Public Suffix List) project.
+A categorized, biased version of the PSL (Public Suffix List). A extpsl (Extended Public Suffix List) project.
 
-## Instructions on pulling and using this list can be found at https://catagorized.extended.publicsuffix.net/
+## Instructions on pulling and using this list can be found at https://Categorized.extended.publicsuffix.net/

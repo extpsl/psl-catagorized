@@ -1,4 +1,4 @@
-// PSL Catagorized
+// PSL categorized
 // List Catagory: Private Domain Registry
 // List Catagory Definition: PSL included entries that was registered by a private party unaffiliated with the TLD-
 // operator under IANA delegated ccTLD, gTLD, or NewgTLD, that functions like a TLD. Some may call this a pTLD.-
@@ -9,16 +9,16 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-// PSL Catagorized is a biased version of the PSL created by @pencilnav, and meant to be used alongside the official 
+// PSL categorized is a biased version of the PSL created by @pencilnav, and meant to be used alongside the official 
 // Public Suffix List (PSL). publicsuffix.net is registered by @pencilnav, and is not affiliated with the PSL project.
 // The official Public Suffix List may be obtained via https://publicsuffix.org/list/public_suffix_list.dat.
 
-// ONLY pull this list from https://catagorized.extended.publicsuffix.net/list/private-domain-registry.txt,
+// ONLY pull this list from https://categorized.extended.publicsuffix.net/list/private-domain-registry.txt,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// Instructions on pulling and using this list can be found at https://catagorized.extended.publicsuffix.net/docs/.
+// Instructions on pulling and using this list can be found at https://categorized.extended.publicsuffix.net/docs/.
 
-// ===BEGIN PSL-CATAGORIZED LIST===
+// ===BEGIN PSL-CATEGORIZED LIST===
 
 // Africa.com Web Solutions Ltd : https://registry.africa.com
 // Submitted by Gavin Brown <gavin.brown@centralnic.com>
@@ -194,4 +194,4 @@ v.ua
 
 
 
-// ===END PSL-CATAGORIZED LIST===
+// ===END PSL-CATEGORIZED LIST===
