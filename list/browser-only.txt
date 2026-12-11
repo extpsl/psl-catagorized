@@ -13,7 +13,7 @@
 // Public Suffix List (PSL). publicsuffix.net is registered by @pencilnav, and is not affiliated with the PSL project.
 // The official Public Suffix List may be obtained via https://publicsuffix.org/list/public_suffix_list.dat.
 
-// ONLY pull this list from https://catagorized.extended.publicsuffix.net/list/free-private-domain-registry.txt,
+// ONLY pull this list from https://catagorized.extended.publicsuffix.net/list/browser-only.txt,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
 // Instructions on pulling and using this list can be found at https://catagorized.extended.publicsuffix.net/docs/.
