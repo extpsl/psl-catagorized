@@ -1,6 +1,6 @@
 // PSL Catagorized
-// Catagory: Free Private Domain Registry
-// Catagory Definition: PSL included entries that was registered by a private party unaffiliated with the TLD-
+// List Catagory: Free Private Domain Registry
+// List Catagory Definition: PSL included entries that was registered by a private party unaffiliated with the TLD-
 // operator under IANA delegated ccTLD, gTLD, or NewgTLD, that functions like a TLD. Some may call this a pTLD.-
 // some DDNS domains, domains that offers NS delegation for SLDs, or operates similar to an IANA TLD may also be in-
 // this catagory. "Free" means it can be registered at no cost. You may use this as a blocklist for your service.
